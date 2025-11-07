@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BlussFul/blPEARL/releases">
-    <img src="https://img.shields.io/github/v/release/BlussFul/blPEARL?style=for-the-badge&color=brightgreen" alt="Latest Release">
+  <a href="https://github.com/BlussFul/bl-pearl/releases">
+    <img src="https://img.shields.io/github/v/release/BlussFul/bl-pearl?style=for-the-badge&color=brightgreen" alt="Latest Release">
   </a>
-  <a href="https://github.com/BlussFul/blPEARL/issues">
-    <img src="https://img.shields.io/github/issues/BlussFul/blPEARL?style=for-the-badge&color=yellow" alt="Issues">
+  <a href="https://github.com/BlussFul/bl-pearl/issues">
+    <img src="https://img.shields.io/github/issues/BlussFul/bl-pearl?style=for-the-badge&color=yellow" alt="Issues">
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.16--1.20-blue?style=for-the-badge" alt="Minecraft Versions">
 </p>
@@ -22,7 +22,7 @@
 
 ## 📖 Описание
 
-**blPEARL** — это лёгкий и стабильный плагин, который улучшает механику эндер-пёрлов в Minecraft.  
+**bl-pearl** — это лёгкий и стабильный плагин, который улучшает механику эндер-пёрлов в Minecraft.  
 Он добавляет **рикошеты от выбранных блоков**, **проверку на застревание игроков**, а также защиту от телепортации внутрь блоков.
 
 🌀 Основные возможности:
@@ -42,7 +42,7 @@
 
 ## 🧩 Установка
 
-1. Скачайте последнюю версию из [Releases](https://github.com/BlussFul/blPEARL/releases)  
+1. Скачайте последнюю версию из [Releases](https://github.com/BlussFul/bl-pearl/releases)  
 2. Поместите файл **blPEARL.jar** в папку `plugins/`  
 3. Перезапустите сервер  
 4. При первом запуске автоматически создастся файл `config.yml`
