@@ -1,0 +1,15 @@
+name: bl-pearl
+version: 1.0
+main: com.blussful.pearl.blPEARL
+api-version: 1.16
+author: Blussful
+description: Плагин для рикошета эндер-перлов и защиты от бага с телепортом
+commands:
+  blpearl-reload:
+    description: Перезагрузить конфиг плагина
+    usage: /blpearl-reload
+    aliases: [blpr, blreload]
+permissions:
+  blpearl.reload:
+    description: Позволяет перезагружать конфиг
+    default: op
